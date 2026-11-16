@@ -4,7 +4,7 @@ ISCG7420 Web Application Development - Assignment 1, Task 2
 
 Student: Adithyan Suji (Student ID: 1589957)
 
-Live website: https://pikiora-clinic.onrender.com
+Live website: https://pikiora-a1.onrender.com
 
 ## Apps
 
