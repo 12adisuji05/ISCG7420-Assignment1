@@ -1,7 +1,7 @@
 # Based on https://render.com/docs/deploy-django
 services:
   - type: web
-    name: pikiora-clinic
+    name: pikiora-a1
     runtime: python
     plan: free
     buildCommand: ./build.sh
